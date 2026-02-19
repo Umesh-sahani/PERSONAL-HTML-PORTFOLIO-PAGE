@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>About — Antigravity Portfolio</title>
+  <meta name="description" content="The story, mission, and ethos behind Antigravity." />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+
+<body>
+
+  <!-- NAV DOCK -->
+  <nav class="nav-dock" id="navDock">
+    <a href="index.html" class="nav-logo"><span class="text-gradient">AG</span></a>
+    <div class="nav-links">
+      <a href="index.html">Home</a><a href="work.html">Work</a><a href="services.html">Services</a>
+      <a href="about.html" class="active">About</a><a href="experience.html">Experience</a>
+      <a href="journal.html">Journal</a><a href="contact.html" class="nav-cta">Contact</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Toggle menu"><span></span><span></span><span></span></button>
+  </nav>
+  <div class="mobile-menu" id="mobileMenu">
+    <a href="index.html">Home</a><a href="work.html">Work</a><a href="services.html">Services</a>
+    <a href="about.html">About</a><a href="experience.html">Experience</a><a href="journal.html">Journal</a><a
+      href="contact.html">Contact</a>
+  </div>
+
+  <!-- ABOUT HERO — Split Screen -->
+  <section class="section-padding" style="padding-top:140px;">
+    <div class="container">
+      <div class="about-split">
+        <!-- LEFT: Image -->
+        <div class="about-image">
+          <div class="about-image-frame glass">
+            <div class="about-placeholder-img">
+              <svg width="80" height="80" viewBox="0 0 24 24" fill="none" stroke="#38BDF8" stroke-width="1"
+                stroke-linecap="round">
+                <circle cx="12" cy="8" r="4" />
+                <path d="M20 21a8 8 0 1 0-16 0" />
+              </svg>
+              <p style="color:var(--slate);font-size:0.8rem;margin-top:12px;">Your Photo Here</p>
+            </div>
+          </div>
+          <!-- Floating Stats -->
+          <div class="about-stat glass"
+            style="position:absolute;bottom:20px;right:-20px;animation:float 4s infinite cubic-bezier(0.4,0,0.2,1);">
+            <span class="text-gradient" style="font-size:1.8rem;font-weight:800;">5+</span>
+            <span class="text-secondary" style="font-size:0.75rem;">Years Exp.</span>
+          </div>
+        </div>
+        <!-- RIGHT: Bio -->
+        <div class="about-bio">
+          <p class="text-secondary"
+            style="font-size:0.85rem;text-transform:uppercase;letter-spacing:3px;margin-bottom:12px;">About Me</p>
+          <h1
+            style="font-size:clamp(1.8rem,4vw,2.8rem);font-weight:800;letter-spacing:-1px;line-height:1.15;margin-bottom:24px;">
+            Crafting the future,<br /><span class="text-gradient">one pixel at a time.</span>
+          </h1>
+          <p class="text-secondary" style="font-size:1.05rem;line-height:1.8;margin-bottom:20px;">
+            I'm a creative developer and designer obsessed with the intersection of aesthetics and engineering. With
+            over five years of experience shipping products for startups and enterprises, I believe that great design
+            isn't just seen — it's felt.
+          </p>
+          <p class="text-secondary" style="font-size:1.05rem;line-height:1.8;margin-bottom:32px;">
+            My toolkit spans the full spectrum: from Figma wireframes to React component libraries, from WebGL shaders
+            to CI/CD pipelines. I thrive where creativity meets complexity.
+          </p>
+          <div style="display:flex;gap:12px;flex-wrap:wrap;">
+            <a href="contact.html" class="btn-primary">Get in Touch <span>&rarr;</span></a>
+            <a href="#mission" class="btn-outline">My Mission <span>&darr;</span></a>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PERSONAL MISSION -->
+  <section id="mission" class="section-padding" style="border-top:1px solid rgba(248,250,252,0.08);">
+    <div class="container" style="max-width:800px;text-align:center;">
+      <p class="text-secondary"
+        style="font-size:0.85rem;text-transform:uppercase;letter-spacing:3px;margin-bottom:12px;">Personal Mission</p>
+      <h2
+        style="font-size:clamp(1.6rem,3.5vw,2.4rem);font-weight:800;letter-spacing:-0.5px;line-height:1.2;margin-bottom:24px;">
+        "To engineer digital experiences so refined,<br />they feel <span class="text-gradient">weightless</span>."
+      </h2>
+      <p class="text-secondary" style="font-size:1.05rem;line-height:1.9;max-width:620px;margin:0 auto;">
+        I believe technology should disappear into the experience. My mission is to push the boundaries of what's
+        possible on the web — creating interfaces that inspire awe, drive engagement, and make the complex feel
+        effortless.
+      </p>
+    </div>
+  </section>
+
+  <!-- SKILLS GRID -->
+  <section class="section-padding" style="border-top:1px solid rgba(248,250,252,0.08);">
+    <div class="container">
+      <h2
+        style="text-align:center;font-size:clamp(1.6rem,3vw,2.2rem);font-weight:800;letter-spacing:-0.5px;margin-bottom:48px;">
+        Skills & <span class="text-gradient">Expertise</span></h2>
+      <div class="skills-grid">
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">96%</span>
+          <p>Frontend Dev</p>
+        </div>
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">90%</span>
+          <p>UI/UX Design</p>
+        </div>
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">85%</span>
+          <p>Backend Dev</p>
+        </div>
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">88%</span>
+          <p>Motion Design</p>
+        </div>
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">82%</span>
+          <p>3D / WebGL</p>
+        </div>
+        <div class="skill-item glass"><span class="text-gradient" style="font-size:1.4rem;font-weight:800;">92%</span>
+          <p>Branding</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><span class="nav-logo" style="font-size:1.5rem"><span
+              class="text-gradient">Antigravity</span></span>
+          <p>Engineering weightless digital experiences.</p>
+        </div>
+        <div class="footer-col">
+          <h4>Pages</h4><a href="index.html">Home</a><a href="work.html">Work</a><a href="services.html">Services</a><a
+            href="about.html">About</a>
+        </div>
+        <div class="footer-col">
+          <h4>More</h4><a href="experience.html">Experience</a><a href="journal.html">Journal</a><a
+            href="contact.html">Contact</a>
+        </div>
+        <div class="footer-col">
+          <h4>Connect</h4><a href="#">GitHub</a><a href="#">LinkedIn</a><a href="#">Twitter / X</a>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>&copy; 2026 Antigravity. All rights reserved.</span>
+        <div class="footer-bottom-links"><a href="#">Privacy</a><a href="#">Terms</a></div>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const navDock = document.getElementById('navDock'); window.addEventListener('scroll', () => navDock.classList.toggle('scrolled', window.scrollY > 50));
+    const hamburger = document.getElementById('hamburger'), mobileMenu = document.getElementById('mobileMenu');
+    hamburger.addEventListener('click', () => { hamburger.classList.toggle('active'); mobileMenu.classList.toggle('open'); document.body.style.overflow = mobileMenu.classList.contains('open') ? 'hidden' : ''; });
+    mobileMenu.querySelectorAll('a').forEach(l => l.addEventListener('click', () => { hamburger.classList.remove('active'); mobileMenu.classList.remove('open'); document.body.style.overflow = ''; }));
+  </script>
+</body>
+
+</html>
